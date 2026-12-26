@@ -123,6 +123,10 @@ muse-connector-kit/
     └── custom.github-zen/   # 完整示例：公开 API，无需凭据
 ```
 
+## 🤖 给 Muse 的通用指令
+
+仓库根目录的 [MUSE.md](MUSE.md) 是一份可直接复制给任何 Muse 的通用指令：用户要求创建/接入新连接器时，Muse 按其中流程用本仓库完成（create 脚手架 → 填 endpoints → 凭据安全录入 → validate → 实测）。
+
 ## 🤝 参与贡献
 
 欢迎 Issue 和 Pull Request。提交前请确保：
