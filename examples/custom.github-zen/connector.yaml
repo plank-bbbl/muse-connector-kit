@@ -1,0 +1,6 @@
+id: "custom.github-zen"
+title: "GitHub Zen"
+description: "Fetch a random Zen of GitHub quote from the public GitHub API. No credential needed."
+include_in_prompt: false
+require_auth: false
+aliases: ["zen"]

@@ -1,0 +1,7 @@
+# Muse 自定义连接器描述文件，与 CONNECTOR.md 放在同一目录：
+# ~/workspace/custom-connectors/custom.{{provider}}/connector.yaml
+id: "custom.{{provider}}"
+title: "{{title}}"
+description: "{{description}}"
+include_in_prompt: true
+require_auth: {{requireAuth}}
